@@ -1,3 +1,5 @@
+# THIS CLIENT HAS BEEN DEPRECATED AND MOVED TO https://github.com/AmanLovesCats/Repuls-Client PLEASE VISIT THERE FOR THE LATEST VERSION
+
 REPULS.IO is a game developed by [@developer-docski](https://github.com/tahirG?tab=sponsoring). This is just a native client made by me so that you can use the tiny benefits of a client before its release. Currently supports Windows(V1.20.0 Released)
 
 What this client does:
@@ -31,3 +33,4 @@ You can check the files with an antivirus first if you like, there's not a lot i
 Contact me if you want to install this on MacOS/Linux, Discord: aman_and_cats.
 
 Inspired by [NeXiDE's NeXi-Client](https://github.com/NeXi-Client/NeXi-Client).
+
